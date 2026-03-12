@@ -1,0 +1,9 @@
+{
+  "id": "obsidian-craft-datatable",
+  "name": "Craft Datatable",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Render ```datatable and ```spreadsheet code blocks as interactive sortable tables with typed columns (badge, currency, percent, boolean, date).",
+  "author": "panyuhang",
+  "isDesktopOnly": false
+}

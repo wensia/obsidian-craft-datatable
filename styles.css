@@ -1,0 +1,228 @@
+/* ── Craft Datatable Plugin — Minimal Design ───────────────────────────── */
+
+.craft-datatable {
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, var(--text-normal) 8%, transparent);
+  background: var(--background-primary);
+  margin: 12px 0;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+/* Title bar — subtle, lightweight */
+.craft-datatable-title {
+  padding: 10px 16px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--text-muted);
+  border-bottom: 1px solid color-mix(in srgb, var(--text-normal) 6%, transparent);
+}
+
+/* Scroll wrapper */
+.craft-datatable-scroll {
+  max-height: 420px;
+  overflow: auto;
+}
+
+/* Table base */
+.craft-datatable table {
+  width: 100%;
+  min-width: max-content;
+  border-collapse: collapse;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* ── Header ────────────────────────────────────────────────────────────── */
+
+.craft-datatable thead tr {
+  border-bottom: 1px solid color-mix(in srgb, var(--text-normal) 8%, transparent);
+}
+
+.craft-datatable th {
+  padding: 9px 16px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-faint);
+  cursor: pointer;
+  user-select: none;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+.craft-datatable th:hover {
+  color: var(--text-normal);
+}
+
+.craft-datatable .header-content {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+}
+
+/* ── Body ──────────────────────────────────────────────────────────────── */
+
+.craft-datatable tbody tr {
+  border-bottom: 1px solid color-mix(in srgb, var(--text-normal) 4%, transparent);
+  transition: background 0.15s ease;
+}
+
+.craft-datatable tbody tr:last-child {
+  border-bottom: none;
+}
+
+.craft-datatable tbody tr:hover {
+  background: color-mix(in srgb, var(--text-normal) 3%, transparent);
+}
+
+/* Cells */
+.craft-datatable td {
+  padding: 10px 16px;
+  white-space: nowrap;
+  color: var(--text-normal);
+}
+
+/* Zebra striping — very subtle */
+.craft-datatable tbody tr:nth-child(even) {
+  background: color-mix(in srgb, var(--text-normal) 1.5%, transparent);
+}
+
+.craft-datatable tbody tr:nth-child(even):hover {
+  background: color-mix(in srgb, var(--text-normal) 4%, transparent);
+}
+
+/* ── Alignment ─────────────────────────────────────────────────────────── */
+
+.craft-datatable .align-right {
+  text-align: right;
+}
+
+.craft-datatable .align-left {
+  text-align: left;
+}
+
+.craft-datatable .align-center {
+  text-align: center;
+}
+
+/* ── Typography ────────────────────────────────────────────────────────── */
+
+.craft-datatable .tabular-nums {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+}
+
+/* ── Semantic colors ───────────────────────────────────────────────────── */
+
+.craft-datatable .text-success {
+  color: #22c55e;
+}
+
+.craft-datatable .text-destructive {
+  color: #ef4444;
+}
+
+.theme-dark .craft-datatable .text-success {
+  color: #4ade80;
+}
+
+.theme-dark .craft-datatable .text-destructive {
+  color: #f87171;
+}
+
+.craft-datatable .text-muted {
+  color: var(--text-faint);
+}
+
+.craft-datatable .text-null {
+  color: var(--text-faint);
+  opacity: 0.35;
+}
+
+/* ── Badges — rounded pill style ───────────────────────────────────────── */
+
+.craft-datatable .badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 9999px;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: 0.01em;
+}
+
+.craft-datatable .badge-green {
+  background: rgba(34, 197, 94, 0.12);
+  color: #16a34a;
+}
+
+.craft-datatable .badge-red {
+  background: rgba(239, 68, 68, 0.12);
+  color: #dc2626;
+}
+
+.craft-datatable .badge-gray {
+  background: color-mix(in srgb, var(--text-normal) 7%, transparent);
+  color: var(--text-muted);
+}
+
+.theme-dark .craft-datatable .badge-green {
+  background: rgba(74, 222, 128, 0.12);
+  color: #4ade80;
+}
+
+.theme-dark .craft-datatable .badge-red {
+  background: rgba(248, 113, 113, 0.12);
+  color: #f87171;
+}
+
+/* ── Sort icon ─────────────────────────────────────────────────────────── */
+
+.craft-datatable .sort-icon {
+  width: 10px;
+  height: 10px;
+  flex-shrink: 0;
+  transition: opacity 0.2s ease;
+}
+
+.craft-datatable .sort-icon.active {
+  opacity: 0.5;
+}
+
+.craft-datatable .sort-icon.inactive {
+  opacity: 0;
+}
+
+.craft-datatable th:hover .sort-icon.inactive {
+  opacity: 0.2;
+}
+
+/* ── Empty state ───────────────────────────────────────────────────────── */
+
+.craft-datatable .no-rows {
+  text-align: center;
+  padding: 32px 16px;
+  color: var(--text-faint);
+  font-size: 13px;
+}
+
+/* ── Fallback code block ───────────────────────────────────────────────── */
+
+.craft-datatable-fallback {
+  padding: 16px;
+  margin: 12px 0;
+  background: var(--background-secondary);
+  border-radius: 10px;
+  border: 1px solid color-mix(in srgb, var(--text-normal) 8%, transparent);
+  overflow-x: auto;
+}
+
+.craft-datatable-fallback code {
+  font-size: 13px;
+  white-space: pre-wrap;
+  word-break: break-word;
+  color: var(--text-muted);
+}
